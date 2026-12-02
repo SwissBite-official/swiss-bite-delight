@@ -36,7 +36,7 @@ export const Products = () => {
     },
   ];
 
-  const ProductCard = ({ product, index }: { product: any, index: number }) => (
+  const ProductCard = ({ product, index }: { product: (typeof chocolateProducts)[number]; index: number }) => (
     <motion.div
       key={product.name}
       initial={{ opacity: 0, y: 20 }}
